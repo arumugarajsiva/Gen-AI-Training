@@ -1,0 +1,7 @@
+virutal_env\Include
+virtual_env\Lib
+virtual_env\Scripts
+virtual_env\pyvenv.cfg
+.env
+.venv
+models/

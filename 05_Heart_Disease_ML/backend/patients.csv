@@ -1,0 +1,21 @@
+name,age,weight,bloodSugar,bloodPressure,smoker,chronic_disease,diabetic,alcoholic
+Amanda Garcia,56,94.4,129.0,144.4,1,1,0,0
+Sarah Taylor,50,53.4,100.3,104.2,0,0,0,0
+Daniel Martinez,62,88.0,124.3,102.4,0,1,0,0
+Daniel Lopez,47,87.6,104.1,103.4,0,0,0,0
+Sarah Perez,28,66.6,82.3,147.3,1,1,0,1
+Robert Lopez,26,86.7,122.5,167.4,0,0,0,1
+Emily Anderson,33,83.2,151.8,98.4,1,0,1,1
+Sophia Perez,66,92.0,168.1,106.3,0,0,1,0
+Emma Wilson,72,59.6,178.0,136.3,0,0,1,1
+Emma Anderson,43,68.0,86.3,136.5,0,0,0,1
+Daniel Brown,39,95.0,106.3,112.3,1,0,0,0
+Daniel Martinez,28,63.5,182.6,110.3,1,0,1,0
+Christopher Jackson,63,77.3,164.4,114.7,1,0,1,0
+Charles Taylor,43,50.9,94.0,122.2,0,0,0,0
+James Lee,26,60.4,149.8,108.2,1,0,1,1
+Sarah Thomas,54,81.8,137.7,106.9,0,1,1,0
+Jennifer Martinez,49,59.8,182.3,150.6,1,1,1,0
+William Jackson,64,52.5,138.0,112.3,1,0,1,0
+Christopher Williams,22,69.8,127.5,117.2,0,0,1,0
+Mark Williams,66,91.8,143.5,106.5,1,0,1,0

@@ -1,0 +1,21 @@
+patient_name,prediction,probability,risk_level
+Amanda Garcia,1,0.9908935922213077,High Risk
+Sarah Taylor,0,0.023048527100976844,Low Risk
+Daniel Martinez,0,0.43357363489401707,Medium Risk
+Daniel Lopez,0,0.021595926716734885,Low Risk
+Sarah Perez,1,0.9627427733850568,High Risk
+Robert Lopez,0,0.38993084919706616,Medium Risk
+Emily Anderson,1,0.5265726592879065,Medium Risk
+Sophia Perez,1,0.5479841996389946,Medium Risk
+Emma Wilson,1,0.9105161097755852,High Risk
+Emma Anderson,0,0.12780825933608114,Low Risk
+Daniel Brown,0,0.21673709528408233,Low Risk
+Daniel Martinez,1,0.6945755886802084,High Risk
+Christopher Jackson,1,0.944548923430026,High Risk
+Charles Taylor,0,0.055935938625390993,Low Risk
+James Lee,1,0.5929143739194728,Medium Risk
+Sarah Thomas,1,0.9226703996440576,High Risk
+Jennifer Martinez,1,0.9994648240595921,High Risk
+William Jackson,1,0.9305967451381666,High Risk
+Christopher Williams,0,0.22169860395499108,Low Risk
+Mark Williams,1,0.9195105270510368,High Risk
